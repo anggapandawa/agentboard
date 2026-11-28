@@ -1,0 +1,10 @@
+{
+  "network": "bsctestnet",
+  "chainId": 97,
+  "status": "PENDING_FAUCET",
+  "note": "Testnet deployment blocked: deployer has 0 tBNB. Official BSC testnet faucet (https://www.bnbchain.org/en/testnet-faucet) requires solving an hCaptcha in a browser. Fund the deployer below with 0.1 tBNB from the faucet, then run: npx hardhat run scripts/deploy.js --network bscTestnet && npx hardhat run scripts/e2e-testnet.js --network bscTestnet",
+  "testDeployer": "0xf239a94FaB3C479481abC74892B7770f51f04BB2",
+  "testUser2": "0xbF4AeD64e3bc61d3617DC2267F9F5cd30948C12c",
+  "mockAgentId": "0x0000000000000000000000000000000000000000",
+  "agentBoard": "0x0000000000000000000000000000000000000000"
+}
