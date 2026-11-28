@@ -71,6 +71,6 @@ gating end to end.
 
 ## Links
 
-- Repository: _TBD — prepare locally; pushing to GitHub needs the user's GitHub account_
+- Repository: https://github.com/anggapandawa/agentboard (public, pushed 28 Nov 2026)
 - README: see repo `README.md`
 - Build log: see repo `BUILD_LOG.md`
